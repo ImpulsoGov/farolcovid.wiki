@@ -1,4 +1,3 @@
-# Histórico de Versões
 
 ## Lançamento v1.0: [29/05/2020 (github)](https://github.com/ImpulsoGov/farolcovid/pull/120)
 Muitos e muitos rascunhos no [Figma](https://www.figma.com/file/s7Vmm1gNhju4UwpBMRdTtz/CoronaVirus-(Copy)-(Copy)?node-id=0%3A1), pesquisa com gestores e especialistas para desenharmos os indicadores de acompanhamento da pandemia: junto ao SimulaCovid, adicionamos os cálculos de taxa de subnotificação e ritmo de contágio para criar o conjunto de indicadores de monitoramento da crise de Covid-19 em estados e municípios.
